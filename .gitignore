@@ -1,0 +1,33 @@
+# Кэш байт-кода Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Виртуальные окружения Python
+venv/
+env/
+.venv/
+
+# Настройки IDE (PyCharm, VS Code)
+.idea/
+.vscode/
+*.swp
+
+# Файлы операционной системы (Windows, macOS)
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Логи и базы данных (если появятся в будущем)
+*.log
+*.sqlite3
+
+# Папки для сборки (если будете компилировать в .exe через PyInstaller)
+build/
+dist/
+*.spec
+
+# Опционально: папка с загрузками клиента (если вы сохраняете файлы в конкретную директорию проекта)
+# downloads/
+# files/
